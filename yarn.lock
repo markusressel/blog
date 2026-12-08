@@ -1274,7 +1274,7 @@
   optionalDependencies:
     ipx "^4.1.0"
 
-"@nuxt/kit@4.7.1", "@nuxt/kit@^4.4.4", "@nuxt/kit@^4.6.4":
+"@nuxt/kit@4.7.1", "@nuxt/kit@^4.4.4", "@nuxt/kit@^4.6.1", "@nuxt/kit@^4.6.2", "@nuxt/kit@^4.6.4":
   version "4.7.1"
   resolved "https://registry.yarnpkg.com/@nuxt/kit/-/kit-4.7.1.tgz#be9dde239e9750e8004996817b822a22a1003668"
   integrity sha512-Eiph7XezuOxO9aCPAkD0sSYqgRI66EKWcXXmeDg2+fni5xc5lVK6WMtVo1FbVnvzp60hyTwcYBkahqoecTpy6Q==
@@ -1344,31 +1344,6 @@
     package-manager-detector "^1.9.0"
     pathe "^2.0.3"
     rc9 "^3.1.0"
-    scule "^1.3.0"
-    std-env "^4.3.0"
-    tinyexec "^1.3.1"
-    tinyglobby "^0.2.17"
-    unctx "^3.0.1"
-    verkit "^0.5.0"
-
-"@nuxt/kit@^4.6.1", "@nuxt/kit@^4.6.2":
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/@nuxt/kit/-/kit-4.7.0.tgz#2985d50d20f52d80f555c0d573a236bc90576186"
-  integrity sha512-78NsjcazI8PQPE0H8+mx+0c4Wm1GlvM5Oxj60sCHil0TUjTMjqRVMoORgJLPyPulMhD2Ih1rEZh5TEvXkytdLA==
-  dependencies:
-    consola "^3.4.2"
-    defu "^6.1.7"
-    destr "^2.0.5"
-    errx "^0.2.2"
-    exsolve "^1.2.0"
-    ignore "^7.0.16"
-    klona "^2.0.6"
-    microdiff "^1.6.0"
-    nostics "^1.4.0"
-    package-manager-detector "^1.9.0"
-    pathe "^2.0.3"
-    rc9 "^3.1.0"
-    rou3 "^1.0.0"
     scule "^1.3.0"
     std-env "^4.3.0"
     tinyexec "^1.3.1"
@@ -1588,21 +1563,21 @@
     vfile "^6.0.3"
 
 "@nuxtjs/sitemap@^9.1.0":
-  version "9.2.0"
-  resolved "https://registry.yarnpkg.com/@nuxtjs/sitemap/-/sitemap-9.2.0.tgz#003cefa402008d8e04a822a6b13d3404c94c86ca"
-  integrity sha512-u0OjbmgyLtIWU0+XUxmwxWlfEiIjLqktRp5EbGsz4bMQTUCZciwt23D2C6c8FoIAYjXmw5KRTS7865Bp25iE4Q==
+  version "9.3.0"
+  resolved "https://registry.yarnpkg.com/@nuxtjs/sitemap/-/sitemap-9.3.0.tgz#c6eac201e591b38e5b553849fb940e82f0867fc6"
+  integrity sha512-BDEd12OBWkXjMoadXcfAYT7vZJP0GnSySj2UnLlugKVLm4/htB4He3QKX84KDn9YZ6mrwKQtkZkgfJMUR3VGvw==
   dependencies:
     "@nuxt/kit" "^4.6.4"
     consola "^3.4.2"
     defu "^6.1.7"
     nuxt-site-config "^5.0.4"
-    nuxtseo-shared "^6.0.3"
+    nuxtseo-shared "^6.0.5"
     ofetch "^1.5.1"
     ohash "^2.0.11"
     oxc-parser "^0.157.0"
     oxc-walker "^1.1.1"
     radix3 "^1.1.2"
-    sitemapd "^0.2.3"
+    sitemapd "^0.2.4"
     ufo "^1.6.4"
     ultrahtml "^1.7.0"
 
@@ -5746,7 +5721,7 @@ ignore@^5.1.4, ignore@^5.2.0:
   resolved "https://registry.yarnpkg.com/ignore/-/ignore-5.3.2.tgz#3cd40e729f3643fd87cb04e50bf0eb722bc596f5"
   integrity sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==
 
-ignore@^7.0.14, ignore@^7.0.16, ignore@^7.0.17, ignore@^7.0.5:
+ignore@^7.0.14, ignore@^7.0.17, ignore@^7.0.5:
   version "7.0.17"
   resolved "https://registry.yarnpkg.com/ignore/-/ignore-7.0.17.tgz#53766c7486ac0b5a1449076bcf081bae0341436a"
   integrity sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==
@@ -7562,10 +7537,10 @@ nuxt@^4.6.4:
     vue-component-type-helpers "^3.3.14"
     vue-router "^5.5.3"
 
-nuxtseo-shared@^6.0.3:
-  version "6.0.5"
-  resolved "https://registry.yarnpkg.com/nuxtseo-shared/-/nuxtseo-shared-6.0.5.tgz#71b7b688bc0799d320c1d51ea4bff0dc52da6c52"
-  integrity sha512-fnK322sfiP1G0dACPkk/iW7ht3dRMSWw6WP2aX/mhhf1RpgbyxLSI5KqoOKy+e8pweVu4VFBufZq6oahfOQc2w==
+nuxtseo-shared@^6.0.3, nuxtseo-shared@^6.0.5:
+  version "6.0.6"
+  resolved "https://registry.yarnpkg.com/nuxtseo-shared/-/nuxtseo-shared-6.0.6.tgz#d97debc75fcad0c53060b7e5604578be4c415374"
+  integrity sha512-LsHVFNPVrzjJl8yKi41mERR68ZwLRILubQXzsVD8I5SCskQcVGzXEjiiCxDp+YAf3m1excsDLnyAmEYTq1/Z6Q==
   dependencies:
     "@nuxt/kit" "^4.6.1"
     consola "^3.4.2"
@@ -9044,7 +9019,7 @@ site-config-stack@5.1.1:
   dependencies:
     ufo "^1.6.4"
 
-sitemapd@^0.2.3:
+sitemapd@^0.2.4:
   version "0.2.4"
   resolved "https://registry.yarnpkg.com/sitemapd/-/sitemapd-0.2.4.tgz#049d3024fd9f2330adc1dbbaf448d48df9dcf0d0"
   integrity sha512-fCTQ1p23WSjFyo06GJs6V9hSvyTvTIH7xVppkdltlC34u7z1RU9SM3VuH8CM6oD7gtbCA8UPezN/Y09W8a+0Og==
@@ -9525,10 +9500,15 @@ tinyclip@^1.0.3:
   resolved "https://registry.yarnpkg.com/tinyclip/-/tinyclip-1.0.3.tgz#828333bd904eca37e60363ce21d888e21d6351c3"
   integrity sha512-nTv2raKFMzGG6JJp0lpNDsRPdfFE6UHlu2rVEjXo8vkx1ZS3LW2CVXqIaLu8xZlu+6tbFs9V58Qc/Jmk/Ii7wA==
 
-tinyexec@^1.2.4, tinyexec@^1.3.1, tinyexec@^1.4.0:
+tinyexec@^1.2.4:
   version "1.4.0"
   resolved "https://registry.yarnpkg.com/tinyexec/-/tinyexec-1.4.0.tgz#00ebfefb08f1d608ccbf433743830dffe56c7dee"
   integrity sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==
+
+tinyexec@^1.3.1, tinyexec@^1.4.0:
+  version "1.5.1"
+  resolved "https://registry.yarnpkg.com/tinyexec/-/tinyexec-1.5.1.tgz#e82b1a23469fd53ea259c55b0c3fca77c539f234"
+  integrity sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==
 
 tinyglobby@^0.2.11, tinyglobby@^0.2.15, tinyglobby@^0.2.17:
   version "0.2.17"
