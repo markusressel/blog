@@ -215,9 +215,9 @@
     "@babel/types" "^7.29.17"
 
 "@babel/parser@^7.29.12":
-  version "7.29.18"
-  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.18.tgz#206f34b823f2fe4f4d4b14bd4e65690bf76e44fb"
-  integrity sha512-4FReFlhYgNWMP0TtJaRKdaaARKakI6Gy6j47eOX5fEqVDO3UyftaxM9vHWvGLgWcX88sYJ8w+3ofHuBTrrpXDA==
+  version "7.29.19"
+  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.19.tgz#f30ac9cadcf53d9162953adebd75fe758b7cbdde"
+  integrity sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==
   dependencies:
     "@babel/types" "^7.29.18"
 
@@ -2650,6 +2650,13 @@
   dependencies:
     "@volar/source-map" "2.4.30"
 
+"@volar/language-core@2.4.33":
+  version "2.4.33"
+  resolved "https://registry.yarnpkg.com/@volar/language-core/-/language-core-2.4.33.tgz#cea7e35d5892afe6da34711d31102e1bc1099115"
+  integrity sha512-L9ca3VBXO/2kmch+W9DZScEPbtRgHMG1bI+ok9an6bRrV3faaLZMO6pv+H65VHkO2DGWXeRMu+06kl6TYrm7DA==
+  dependencies:
+    "@volar/source-map" "2.4.33"
+
 "@volar/language-service@2.4.30":
   version "2.4.30"
   resolved "https://registry.yarnpkg.com/@volar/language-service/-/language-service-2.4.30.tgz#1901253c457e3bb51c2ad7b7bafc1d36db7864fe"
@@ -2660,10 +2667,25 @@
     vscode-languageserver-textdocument "^1.0.11"
     vscode-uri "^3.0.8"
 
+"@volar/language-service@2.4.33":
+  version "2.4.33"
+  resolved "https://registry.yarnpkg.com/@volar/language-service/-/language-service-2.4.33.tgz#7a00c0f365c81834559ebb8a3c2728c96d99babc"
+  integrity sha512-efPlcF4VtcrPtj7XhhnNSF0eXfdowo2Kw/vLMD9Hn71dQzaWi/hNsLQ9vChZyMV7dK74jnL2jU9vtD/vkDslBw==
+  dependencies:
+    "@volar/language-core" "2.4.33"
+    vscode-languageserver-protocol "^3.17.5"
+    vscode-languageserver-textdocument "^1.0.11"
+    vscode-uri "^3.0.8"
+
 "@volar/source-map@2.4.30":
   version "2.4.30"
   resolved "https://registry.yarnpkg.com/@volar/source-map/-/source-map-2.4.30.tgz#2199701655ce4bfafb963d64f16125ed4fff2ee8"
   integrity sha512-zym1ob/KwDDyN+0jGVtxwbxJSRRnUvv5HspCtz3yEfVVdCG4/dzxJktMGPAgemqRuVs81O0o/y0q3qOUErR8kg==
+
+"@volar/source-map@2.4.33":
+  version "2.4.33"
+  resolved "https://registry.yarnpkg.com/@volar/source-map/-/source-map-2.4.33.tgz#0931197a1ee7db7d7966a92f83d6add326a4bbdf"
+  integrity sha512-wyixlrG2LrwZ3SdQSMn5MZV4++j5BjD7Q0gxaHW1I3XBjXfMN5Dvs7vQvaJJu5n6+xFi0ruGyZK5sprlcYzCsw==
 
 "@volar/typescript@2.4.30":
   version "2.4.30"
@@ -2672,6 +2694,16 @@
   dependencies:
     "@volar/language-core" "2.4.30"
     "@volar/language-service" "2.4.30"
+    path-browserify "^1.0.1"
+    vscode-uri "^3.0.8"
+
+"@volar/typescript@2.4.33":
+  version "2.4.33"
+  resolved "https://registry.yarnpkg.com/@volar/typescript/-/typescript-2.4.33.tgz#65955c8957d2e88d9cf3a5e0c8243859cc447d14"
+  integrity sha512-SIcmP2yg3JHT5E+D1CfXVbC1yZM0l+Hg+KJKPg11Otlh8rjVwZbB3jqCY38l9hA/HacFkdt/6txLGfnewC+dNw==
+  dependencies:
+    "@volar/language-core" "2.4.33"
+    "@volar/language-service" "2.4.33"
     path-browserify "^1.0.1"
     vscode-uri "^3.0.8"
 
@@ -2739,7 +2771,7 @@
     estree-walker "^2.0.2"
     source-map-js "^1.3.0"
 
-"@vue/compiler-dom@3.5.47":
+"@vue/compiler-dom@3.5.47", "@vue/compiler-dom@^3.5.0":
   version "3.5.47"
   resolved "https://registry.yarnpkg.com/@vue/compiler-dom/-/compiler-dom-3.5.47.tgz#c679b5bb55d6d207bb8e7bab4652bb2f0f188c3c"
   integrity sha512-FSRyMXkIo+qfYNAUFpPipSvXzsbH7uQ2cIcNIk4/kpcSwoy2osIIrVyuPNG1vW6Anvf6kU8Oib+iYs2hBRoikA==
@@ -2747,7 +2779,7 @@
     "@vue/compiler-core" "3.5.47"
     "@vue/shared" "3.5.47"
 
-"@vue/compiler-dom@^3.5.0", "@vue/compiler-dom@^3.5.45":
+"@vue/compiler-dom@^3.5.45":
   version "3.5.46"
   resolved "https://registry.yarnpkg.com/@vue/compiler-dom/-/compiler-dom-3.5.46.tgz#d5596e9d81aa66813f869989215bee482c7e4bbb"
   integrity sha512-Bj3lCSw3DQnDRDxw115XqdLDd0+18Nftlgd8OXSGG+ud74hxJIE17eYrM+VWgQrTMsvJbLh9Hzf2MkwAzru36Q==
@@ -2813,6 +2845,19 @@
     path-browserify "^1.0.1"
     picomatch "^4.0.4"
 
+"@vue/language-core@3.4.1":
+  version "3.4.1"
+  resolved "https://registry.yarnpkg.com/@vue/language-core/-/language-core-3.4.1.tgz#712ea2c9906e3f51759e0150094d5d92627debe1"
+  integrity sha512-xY85jN20QD7ixRF0vKxm2LsQrD6zNHkP9uQe056lA1hm8JS92prpABJkeBI7NVm28FqlKv+xtvq6zrTMKsVcqw==
+  dependencies:
+    "@volar/language-core" "2.4.33"
+    "@vue/compiler-dom" "^3.5.0"
+    "@vue/shared" "^3.5.0"
+    alien-signals "^3.2.1"
+    muggle-string "^0.4.1"
+    path-browserify "^1.0.1"
+    picomatch "^4.0.4"
+
 "@vue/reactivity@3.5.47":
   version "3.5.47"
   resolved "https://registry.yarnpkg.com/@vue/reactivity/-/reactivity-3.5.47.tgz#e076639548abcbefa6d81abef1c3d1a5b0080b4b"
@@ -2847,12 +2892,12 @@
     "@vue/runtime-dom" "3.5.47"
     "@vue/shared" "3.5.47"
 
-"@vue/shared@3.5.46", "@vue/shared@^3.5.0", "@vue/shared@^3.5.22", "@vue/shared@^3.5.46":
+"@vue/shared@3.5.46", "@vue/shared@^3.5.22", "@vue/shared@^3.5.46":
   version "3.5.46"
   resolved "https://registry.yarnpkg.com/@vue/shared/-/shared-3.5.46.tgz#9b96550648bbfe370b79d8d1a9b8a0624cd1f3a0"
   integrity sha512-P1WePbdzHrcIciWtmY2Im9EFhdakd3rZxYqvalOa3SfoxtF35Q8Uhmj1tKn6bWP4utcOpN8ao6BoJUItq0Uf+g==
 
-"@vue/shared@3.5.47":
+"@vue/shared@3.5.47", "@vue/shared@^3.5.0":
   version "3.5.47"
   resolved "https://registry.yarnpkg.com/@vue/shared/-/shared-3.5.47.tgz#880f4aa0890806f88775595236c01feea4f16884"
   integrity sha512-MrIBiAoWPEs9NBg2ZElTghaUMDfpVL+Zbogw31saY9vmHXShBncOAUzuYkAVASRWB3AsDhgCcn8L9LDG7Lez2Q==
@@ -10098,17 +10143,17 @@ vite@^8.0.0, vite@^8.4.0:
     fsevents "~2.3.3"
     napi-windows-process-start-time "^0.1.0"
 
-vscode-jsonrpc@10.0.1:
-  version "10.0.1"
-  resolved "https://registry.yarnpkg.com/vscode-jsonrpc/-/vscode-jsonrpc-10.0.1.tgz#989ae6f2fbf14afdfd82b5f49009fe389121930d"
-  integrity sha512-fGdu32Sp4GeSQ2twML46WPMB6cFfIJ4Vdx1K5s/WPzUYdShVPCGKscYltn5hiNz748xKNJdBHgocAvuN48tLGw==
+vscode-jsonrpc@10.0.2:
+  version "10.0.2"
+  resolved "https://registry.yarnpkg.com/vscode-jsonrpc/-/vscode-jsonrpc-10.0.2.tgz#b31a5f69ecc33391787e4d1339818e6ffdd4dce2"
+  integrity sha512-U6K7wa1t8jTZf7eoHJLKSNdHE0oi9r/+/4TSXWPSLQ2FSQVMYLR5TvzQHrYjwW/lLjq0eTm+pi8vWz4jSV7o4w==
 
 vscode-languageserver-protocol@^3.17.5:
-  version "3.18.6"
-  resolved "https://registry.yarnpkg.com/vscode-languageserver-protocol/-/vscode-languageserver-protocol-3.18.6.tgz#8920420610c8e0fca17a9949fca441d530f3b274"
-  integrity sha512-Ocoa4g/vyB66ZFkIKApV8/FTjQ+EYeOVDkq/nzw9SmfX+L6Ikl5KtL5AjmSAQ7nhqfud1ojiVuy+drHdvAlgUg==
+  version "3.18.7"
+  resolved "https://registry.yarnpkg.com/vscode-languageserver-protocol/-/vscode-languageserver-protocol-3.18.7.tgz#71cd63672951ffd3af741bd430d2585c2d48b5b5"
+  integrity sha512-5oItSZDTTehe0zXzwJCFUMso6RfUb2FWVTFfQxAesV3nTbkY1hjW3O6q8872M9TACEXFcALaU5xU37sGudYI8g==
   dependencies:
-    vscode-jsonrpc "10.0.1"
+    vscode-jsonrpc "10.0.2"
     vscode-languageserver-types "3.18.6"
 
 vscode-languageserver-textdocument@^1.0.11:
@@ -10214,12 +10259,12 @@ vue-router@^5.5.3:
     unplugin-utils "^0.3.2"
 
 vue-tsc@^3.3.14:
-  version "3.3.14"
-  resolved "https://registry.yarnpkg.com/vue-tsc/-/vue-tsc-3.3.14.tgz#ad8429ce963e4c74a74f3da5f2ad9a30dab79697"
-  integrity sha512-URAu2H9AuMZMg9GCgnqbaHHHd8pBZRAwNV2e2yYS8VDsoTVXHiOSo663OS6DkEvauQ2yixn5TPFJ9WV9QIspkA==
+  version "3.4.1"
+  resolved "https://registry.yarnpkg.com/vue-tsc/-/vue-tsc-3.4.1.tgz#09202056667feab33ea241c369edbf83d718e6f5"
+  integrity sha512-0ACJCrew8n0/eEMGcLNlBii7rBfQ4DK8l0SnNtA7PC9M91rCkRw9daYBkakAShJwOMhJPxOa6dgKA+m6qtIzsQ==
   dependencies:
-    "@volar/typescript" "2.4.30"
-    "@vue/language-core" "3.3.14"
+    "@volar/typescript" "2.4.33"
+    "@vue/language-core" "3.4.1"
 
 vue@^3.5.45, vue@^3.5.46:
   version "3.5.47"
