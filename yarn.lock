@@ -7524,9 +7524,9 @@ node-gyp-build@^4.2.2:
   integrity sha512-LA4ZjwlnUblHVgq0oBF3Jl/6h/Nvs5fzBLwdEF4nuxnFdsfajde4WfxtJr3CaiH+F6ewcIB/q4jQ4UzPyid+CQ==
 
 node-html-parser@^9.0.7:
-  version "9.0.22"
-  resolved "https://registry.yarnpkg.com/node-html-parser/-/node-html-parser-9.0.22.tgz#c139fa12b364216fb3c1ece6fff350bf3d6f25ce"
-  integrity sha512-R7HD3fEyVwkK7bTGYVEZSJF6XhTOvshPDSenuDVv7wDqXlnGxddVsyT3KkWFneKuTX0n2jnru3Hq01xEDbEPXA==
+  version "9.1.0"
+  resolved "https://registry.yarnpkg.com/node-html-parser/-/node-html-parser-9.1.0.tgz#9808624a5e467df9a19f06ebf2083b06406f3dbe"
+  integrity sha512-oybjH2MAWzokFlZHP0KcokwUZH/049vInurrI3dHvdOKPaHD5KPFGu2Z9JxRIArK2dK58zM9u93IdLlrmYRQ/Q==
   dependencies:
     css-select "^7.0.0"
     entities "^8.0.0"
